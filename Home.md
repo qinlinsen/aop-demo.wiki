@@ -16,3 +16,12 @@ Aop代理（proxy object）
 织入（weaving）
 
 
+
+
+
+
+
+Joinpoints: Points in a program's execution. For example, joinpoints could define calls to specific methods in a class
+Pointcuts: Program constructs to designate joinpoints and collect specific context at those points
+Advices: Code that runs upon meeting certain conditions. For example, an advice could log a message before executing a joinpoint
+
