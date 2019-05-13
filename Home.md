@@ -1,8 +1,8 @@
 spring aop 的重要概念：
 
-连结点（joint point）
+连结点（joint point）  
 
-切点（pointcut）
+切点（pointcut）可以看成连接点的集合
 
 引入（introduction）
 
